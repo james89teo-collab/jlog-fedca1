@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.log - Your Preferred Partner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- =============================================
+NAVIGATION BAR (Semantic: <nav>)
+Sticky navigation that stays at top
+============================================= -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">J.log</a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><button class="theme-toggle" onclick="toggleTheme()">🌙☀️</button></li>
+            </ul>
+        </div>
+    </nav>
+
+<!-- =============================================
+WHATSAPP FLOATING BUTTON
+Attribute to: https://www.flaticon.com/free-icons/whatsapp Whatsapp icons created by cobynecz - Flaticon
+============================================= -->
+    <a href="https://wa.me/6591689168" class="whatsapp-float" target="_blank" title="Contact us on WhatsApp">
+        <img src="images/whatsapp_icon.png" alt="WhatsApp">
+    </a>
+
+<!-- =============================================
+HEADER SECTION (Semantic: <header>)
+Hero section introducing J.log Holdings
+============================================= -->
+    <header id="home">
+        <div class="header-content">
+            <h1>// Leading the Future of Logistics</h1>
+            <p><em>J.log Holdings — Innovative supply chain solutions trusted by global brands.</em></p>
+            <p class="header-subtitle">Warehousing • Transportation • Cold Chain • Container • Freight • Engineering</p>
+            <a href="contact.html" class="cta-button">Connect with Our Team</a>
+        </div>
+    </header>
+
+<!-- =============================================
+MAIN CONTENT (Semantic: <main>)
+============================================= -->
+    <main>
+<!-- =============================================
+ABOUT US SECTION
+Introduction to J.log business
+============================================= -->
+        <section id="about">
+            <h2>About J.log</h2>
+            <p>Leading the logistics industry with innovative and reliable solutions</p>
+            
+            <div class="about-content">
+                <p><strong>J.log</strong> is a premier logistics company delivering comprehensive, innovation-driven supply chain solutions. With years of industry experience, we provide end-to-end logistics services designed to move your goods safely, efficiently, and on time — supported by technology that keeps your operations one step ahead.</p>
+                
+                <p>Our state-of-the-art facilities and highly skilled team are dedicated to delivering excellence across warehousing, transportation, cold chain management, container logistics, freight forwarding, and engineering solutions. We recognize that every business operates differently, which is why we focus on tailored, data-backed logistics strategies to meet your unique operational needs.</p>
+                
+                <p>At <strong>J.log</strong>, we integrate cutting-edge technologies, smart automation, and real-time visibility tools to optimize your supply chain, reduce costs, and enhance overall productivity. Partner with us for a modern logistics experience built on reliability, innovation, and a deep commitment to your success.</p>
+            </div>
+        </section>
+
+<!-- =============================================
+J.SOLUTIONS SECTION (Services)
+6 service boxes with icons
+Uses CSS Grid for responsive layout
+============================================= -->
+        <section id="services">
+            <h2>J.solutions</h2>
+            <p>Comprehensive logistics services tailored to your business needs</p>
+            
+            <!-- Grid container for 6 service cards -->
+            <div class="services-grid">
+                <!-- Service 1: Warehousing -->
+                <a href="#warehousing-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/warehousing.jpg" alt="Warehouse facility" class="service-icon-img">
+                        </div>
+                        <h3>Warehousing</h3>
+                        <p>Secure, modern warehouse facilities with advanced inventory management systems. Our climate-controlled spaces ensure your products remain in optimal condition.</p>
+                    </div>
+                </a>
+                
+                <!-- Service 2: Transportation -->
+                <a href="#transportation-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/transportation.jpg" alt="transportation truck" class="service-icon-img">
+                        </div>
+                        <h3>Transportation</h3>
+                        <p>Reliable ground transportation services with real-time tracking. Our fleet ensures timely delivery across domestic and international routes.</p>
+                    </div>
+                </a>
+                
+                <!-- Service 3: Cold Chain Logistics -->
+                <a href="#coldchain-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/cold-chain.jpg" alt="Cold chain facility" class="service-icon-img">
+                        </div>
+                        <h3>Cold Chain Logistics</h3>
+                        <p>Temperature-controlled storage and transportation for perishable goods. Maintain product integrity from origin to destination.</p>
+                    </div>
+                </a>
+                
+                <!-- Service 4: Container Logistics -->
+                <a href="#container-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/container.jpg" alt="Container yard" class="service-icon-img">
+                        </div>
+                        <h3>Container Logistics</h3>
+                        <p>Efficient container handling, storage, and transportation services. Streamlined processes for import and export operations.</p>
+                    </div>
+                </a>
+                
+                <!-- Service 5: Freight Forwarding -->
+                <a href="#freight-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/freight.jpg" alt="Seafreight" class="service-icon-img">
+                        </div>
+                        <h3>Freight Forwarding</h3>
+                        <p>Global freight forwarding services by air, sea, and land. Expert customs clearance and documentation support.</p>
+                    </div>
+                </a>
+                
+                <!-- Service 6: Engineering -->
+                <a href="#engineering-details" class="service-card-link">
+                    <div class="service-card">
+                        <div class="service-image">
+                            <img src="images/engineering.jpg" alt="Engineering" class="service-icon-img">
+                        </div>
+                        <h3>Engineering</h3>
+                        <p>Logistics engineering solutions including facility design, automation, and process optimization for maximum efficiency.</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+<!-- =============================================
+FOOTER SECTION (Semantic: <footer>)
+============================================= -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About J.log</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#Warehousing">Warehousing</a></li>
+                    <li><a href="#Transportation">Transportation</a></li>
+                    <li><a href="#Cold-Chain">Cold Chain</a></li>
+                    <li><a href="#Container">Container Logistics</a></li>
+                    <li><a href="#Freight">Freight Forwarding</a></li>
+                    <li><a href="#Engineering">Engineering</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Helpful Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#cookies">Cookies Policy</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul class="footer-links">
+                    <li><a href="https://sg.linkedin.com/">LinkedIn</a></li>
+                    <li><a href="https://www.facebook.com/">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/">Instagram</a></li>
+                    <li><a href="https://x.com/">X</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <a href="#home" class="back-to-top" title="Back to top">↑</a>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 J.log Holdings. All rights reserved.</p>
+        </div>
+    </footer>
+
+<!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - J.log</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!-- =============================================
+NAVIGATION BAR (Semantic: <nav>)
+Sticky navigation that stays at top
+============================================= -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">J.log</a>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+                <li><button class="theme-toggle" onclick="toggleTheme()">🌙☀️</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- =============================================
+WHATSAPP FLOATING BUTTON
+Attribute to: https://www.flaticon.com/free-icons/whatsapp Whatsapp icons created by cobynecz - Flaticon
+    ============================================= -->
+    <a href="https://wa.me/6591689168" class="whatsapp-float" target="_blank" title="Contact us on WhatsApp">
+        <img src="images/whatsapp_icon.png" alt="WhatsApp">
+    </a>
+
+<!-- =============================================
+MAIN CONTENT (Semantic: <main>)
+Contact page only
+============================================= -->
+    <main>
+<!-- =============================================
+CONTACT SECTION
+Form and Map side by side using Flexbox
+============================================= -->
+        <section id="contact" class="contact-page">
+            <h2>Get In Touch</h2>
+            <p>Have a question or need a quote? We're here to help with your logistics needs.</p>
+            
+            <!-- Flexbox container for form and map -->
+            <div class="contact-container">
+                <!-- Contact Form (Left side) -->
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Enter your name">
+                        </div>
+                        
+                        <!-- Email input -->
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        
+                        <!-- Phone input -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+65 1234 5678">
+                        </div>
+                        
+                        <!-- Service selection dropdown -->
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="warehousing">Warehousing</option>
+                                <option value="transportation">Transportation</option>
+                                <option value="coldchain">Cold Chain Logistics</option>
+                                <option value="container">Container Logistics</option>
+                                <option value="freight">Freight Forwarding</option>
+                                <option value="engineering">Engineering</option>
+                                <option value="others">Others</option>
+                            </select>
+                        </div>
+                        
+                        <!-- Message textarea -->
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your logistics needs..."></textarea>
+                        </div>
+                        
+                        <!-- Submit button (dummy submission) -->
+                        <button type="submit" class="submit-button">Send Message</button>
+                    </form>
+                </div>
+                
+                <!-- Map Section (Right side) -->
+                <div class="contact-map">
+                    <h3>Find Us</h3>
+                    <div class="contact-info">
+                        <p><strong>📍 Address:</strong><br>18 J.log Avenue, Singapore 168168</p>
+                        <p><strong>📞 Phone:</strong><br>+65 9168 9168</p>
+                        <p><strong>📧 Email:</strong><br>business@jlog.com.sg</p>
+                        <p><strong>🕐 Business Hours:</strong><br>Mon-Fri: 9:00 AM - 6:00 PM<br>Sat: 9:00 AM - 1:00 PM</p>
+                    </div>
+                    
+                    <!-- Google Maps Embed -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255281.19036501124!2d103.67943804628582!3d1.3143393777750245!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da11238a8b9375%3A0x887869cf52abf5c4!2sSingapore!5e0!3m2!1sen!2ssg!4v1234567890123!5m2!1sen!2ssg"
+                            allowfullscreen="" 
+                            loading="lazy"
+                            title="J.log Location Map">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<!-- =============================================
+FOOTER SECTION (Semantic: <footer>)
+============================================= -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About J.log</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#Warehousing">Warehousing</a></li>
+                    <li><a href="#Transportation">Transportation</a></li>
+                    <li><a href="#Cold-Chain">Cold Chain</a></li>
+                    <li><a href="#Container">Container Logistics</a></li>
+                    <li><a href="#Freight">Freight Forwarding</a></li>
+                    <li><a href="#Engineering">Engineering</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Helpful Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#cookies">Cookies Policy</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <ul class="footer-links">
+                    <li><a href="https://sg.linkedin.com/">LinkedIn</a></li>
+                    <li><a href="https://www.facebook.com/">Facebook</a></li>
+                    <li><a href="https://www.instagram.com/">Instagram</a></li>
+                    <li><a href="https://x.com/">X</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <a href="#contact" class="back-to-top" title="Back to top">↑</a>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 J.log Holdings. All rights reserved.</p>
+        </div>
+    </footer>
+
+<!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
